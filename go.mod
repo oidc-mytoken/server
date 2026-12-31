@@ -1,10 +1,10 @@
 module github.com/oidc-mytoken/server
 
-go 1.26.10
+go 1.27.3
 
 require (
 	github.com/Songmu/prompter v1.0.0
-	github.com/TwiN/gocache/v2 v2.4.0
+	github.com/TwiN/gocache/v2 v2.4.2
 	github.com/arran4/golang-ical v0.3.8
 	github.com/coreos/go-oidc/v3 v3.21.0
 	github.com/evanphx/json-patch/v5 v5.9.11
