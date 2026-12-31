@@ -6,8 +6,8 @@ filippo.io/mldsa v0.0.0-20260711112038-ff3f469cee29/go.mod h1:32qQ5yj3R24Eu03iWF
 github.com/BurntSushi/toml v0.3.1/go.mod h1:xHWCNGjB5oqiDr8zfno3MHue2Ht5sIBksp03qcyfWMU=
 github.com/Songmu/prompter v1.0.0 h1:dW2BBACHBxukpIIALBOCxIsdQOFgAYXSjBy24kPOgEU=
 github.com/Songmu/prompter v1.0.0/go.mod h1:skvsmWqB3131LtocK6gRSEqRkZZndyyZDIQlFPGoij0=
-github.com/TwiN/gocache/v2 v2.4.0 h1:BZ/TqvhipDQE23MFFTjC0MiI1qZ7GEVtSdOFVVXyr18=
-github.com/TwiN/gocache/v2 v2.4.0/go.mod h1:Cl1c0qNlQlXzJhTpAARVqpQDSuGDM5RhtzPYAM1x17g=
+github.com/TwiN/gocache/v2 v2.4.2 h1:d02itqBdVfY8LeK6WRWyPc3qChV2USwtCVdwZcU+lKw=
+github.com/TwiN/gocache/v2 v2.4.2/go.mod h1:zhWXf5zpSvOxX0e5KjUQKoZEZuGnXtgG195lRqj4ItI=
 github.com/adam-hanna/arrayOperations v1.0.1 h1:iAot3I2p4yKrFk8eRhEkuHj0ttOrfFJMWAo7Is/rHwk=
 github.com/adam-hanna/arrayOperations v1.0.1/go.mod h1:nScFkGwh89OyLY/cnXdx/S1maSqxhSXz38so1JxsChQ=
 github.com/anmitsu/go-shlex v0.0.0-20200514113438-38f4b401e2be h1:9AeTilPcZAjCFIImctFaOjnTIavg87rW78vTPkQqLI8=
